@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pract2.2BP1/Pract2.2BP1.vcxproj" />
+  <Project Path="Pract2.2BP2/Pract2.2BP2.vcxproj" />
+  <Project Path="Pract2.2BP3/Pract2.2BP3.vcxproj" />
+  <Project Path="Pract2.2BP4/Pract2.2BP4.vcxproj" />
+  <Project Path="Pract2.2BP5/Pract2.2BP5.vcxproj" />
+  <Project Path="Pract2.2BP6/Pract2.2BP6.vcxproj" />
+</Solution>
